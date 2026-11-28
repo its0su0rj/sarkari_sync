@@ -1,21 +1,21 @@
-last success : 2026-11-26T15:30:07.298076+00:00
+last success : 2026-11-28T15:30:06.483022+00:00
 paused until : -
 
 posts by kind / review status:
   admission    new       8
-  admit_card   new       87
+  admit_card   new       91
   answer_key   new       45
-  certificate  new       8
+  certificate  new       9
   job          new       264
-  other        new       34
+  other        new       35
   result       new       127
   syllabus     new       1
 
 job pages not yet parsed: 0
 
 last 5 runs:
+   2026-11-28T15:30:06+00:00 | api | 14 | 6 | 27 | 12 | ok | 
    2026-11-26T15:30:07+00:00 | api | 26 | 14 | 54 | 24 | ok | 
    2026-11-20T16:54:34+00:00 | api | 7 | 8 | 16 | 5 | ok | 
    2026-11-19T05:21:22+00:00 | api | 12 | 4 | 20 | 10 | ok | 
    2026-11-17T18:42:49+00:00 | api | 7 | 4 | 9 | 5 | ok | 
-   2026-11-17T11:38:59+00:00 | api | 259 | 0 | 23 | 257 | ok | 
